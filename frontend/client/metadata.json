@@ -1,0 +1,5 @@
+{
+  "name": "IIS Link Manager",
+  "description": "Hệ thống quản lý link trong IIS với giao diện hiện đại, hỗ trợ bật/tắt link và phân quyền người dùng.",
+  "requestFramePermissions": []
+}
